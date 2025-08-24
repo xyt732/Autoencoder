@@ -1,0 +1,9 @@
+Model Evaluation Results
+=======================
+
+Model: C:\Users\24174\Desktop\GAN\LeNet_5\checkpoints\lenet5_best.pth
+Device: cuda
+
+Original samples accuracy: 100.00% (1000/1000)
+Adversarial samples accuracy: 44.30% (443/1000)
+Attack success rate: 55.70%

@@ -1,0 +1,19 @@
+Autoencoder Defense Evaluation Results
+=====================================
+
+Model: C:\Users\24174\Desktop\GAN\LeNet_5\checkpoints\lenet5_best.pth
+Autoencoder: C:\Users\24174\Desktop\GAN\Autoencoder\checkpoints\mnist_autoencoder.pth
+Device: cuda
+
+Original samples accuracy: 100.00% (1000/1000)
+Adversarial samples accuracy: 44.30% (443/1000)
+Cleaned samples accuracy: 80.90% (809/1000)
+
+Attack success rate: 55.70%
+Defense success rate: 65.71%
+Defense efficiency: 36.60%
+
+Note:
+- Attack success rate: Percentage of correctly classified original samples that were misclassified as adversarial
+- Defense success rate: Percentage of successfully attacked samples that were correctly classified after cleaning
+- Defense efficiency: Overall improvement in accuracy due to defense

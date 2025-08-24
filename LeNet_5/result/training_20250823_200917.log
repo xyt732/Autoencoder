@@ -1,0 +1,109 @@
+2025-08-23 20:09:17,211 - INFO - Starting LeNet-5 training process...
+2025-08-23 20:09:17,212 - INFO - Model save path: C:\Users\24174\Desktop\GAN\LeNet_5\checkpoints
+2025-08-23 20:09:17,212 - INFO - Log save path: C:\Users\24174\Desktop\GAN\LeNet_5\result
+2025-08-23 20:09:17,212 - INFO - Dataset path: C:\Users\24174\Desktop\GAN\dataset
+2025-08-23 20:09:17,225 - INFO - Using device: cuda
+2025-08-23 20:09:17,225 - INFO - Loading MNIST dataset with batch size: 512...
+2025-08-23 20:09:17,260 - INFO - Training samples: 60000
+2025-08-23 20:09:17,260 - INFO - Test samples: 10000
+2025-08-23 20:09:17,323 - INFO - Model created:
+2025-08-23 20:09:17,323 - INFO - LeNet5(
+  (conv1): Conv2d(1, 6, kernel_size=(5, 5), stride=(1, 1))
+  (pool1): MaxPool2d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)
+  (conv2): Conv2d(6, 16, kernel_size=(5, 5), stride=(1, 1))
+  (pool2): MaxPool2d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)
+  (fc1): Linear(in_features=256, out_features=120, bias=True)
+  (fc2): Linear(in_features=120, out_features=84, bias=True)
+  (fc3): Linear(in_features=84, out_features=10, bias=True)
+)
+2025-08-23 20:09:17,721 - INFO - Epoch: 1 [0/60000 (0%)]	Loss: 2.307476
+2025-08-23 20:09:22,374 - INFO - Epoch: 1 [51200/60000 (85%)]	Loss: 0.200796
+2025-08-23 20:09:23,054 - INFO - Epoch: 1 Training - Average loss: 0.6657, Accuracy: 81.39%
+2025-08-23 20:09:23,055 - INFO - Epoch 1: Skipping test (start test epoch: 10)
+2025-08-23 20:09:23,099 - INFO - Epoch: 2 [0/60000 (0%)]	Loss: 0.176882
+2025-08-23 20:09:27,573 - INFO - Epoch: 2 [51200/60000 (85%)]	Loss: 0.099881
+2025-08-23 20:09:28,318 - INFO - Epoch: 2 Training - Average loss: 0.1427, Accuracy: 95.63%
+2025-08-23 20:09:28,318 - INFO - Epoch 2: Skipping test (start test epoch: 10)
+2025-08-23 20:09:28,367 - INFO - Epoch: 3 [0/60000 (0%)]	Loss: 0.164853
+2025-08-23 20:09:32,803 - INFO - Epoch: 3 [51200/60000 (85%)]	Loss: 0.076099
+2025-08-23 20:09:33,537 - INFO - Epoch: 3 Training - Average loss: 0.0940, Accuracy: 97.14%
+2025-08-23 20:09:33,537 - INFO - Epoch 3: Skipping test (start test epoch: 10)
+2025-08-23 20:09:33,583 - INFO - Epoch: 4 [0/60000 (0%)]	Loss: 0.079815
+2025-08-23 20:09:38,366 - INFO - Epoch: 4 [51200/60000 (85%)]	Loss: 0.054344
+2025-08-23 20:09:39,117 - INFO - Epoch: 4 Training - Average loss: 0.0708, Accuracy: 97.85%
+2025-08-23 20:09:39,117 - INFO - Epoch 4: Skipping test (start test epoch: 10)
+2025-08-23 20:09:39,165 - INFO - Epoch: 5 [0/60000 (0%)]	Loss: 0.077303
+2025-08-23 20:09:43,815 - INFO - Epoch: 5 [51200/60000 (85%)]	Loss: 0.057154
+2025-08-23 20:09:44,548 - INFO - Epoch: 5 Training - Average loss: 0.0599, Accuracy: 98.24%
+2025-08-23 20:09:44,548 - INFO - Epoch 5: Skipping test (start test epoch: 10)
+2025-08-23 20:09:44,597 - INFO - Epoch: 6 [0/60000 (0%)]	Loss: 0.058758
+2025-08-23 20:09:49,240 - INFO - Epoch: 6 [51200/60000 (85%)]	Loss: 0.041343
+2025-08-23 20:09:49,953 - INFO - Epoch: 6 Training - Average loss: 0.0495, Accuracy: 98.50%
+2025-08-23 20:09:49,953 - INFO - Epoch 6: Skipping test (start test epoch: 10)
+2025-08-23 20:09:50,003 - INFO - Epoch: 7 [0/60000 (0%)]	Loss: 0.023916
+2025-08-23 20:09:54,668 - INFO - Epoch: 7 [51200/60000 (85%)]	Loss: 0.027883
+2025-08-23 20:09:55,433 - INFO - Epoch: 7 Training - Average loss: 0.0466, Accuracy: 98.58%
+2025-08-23 20:09:55,433 - INFO - Epoch 7: Skipping test (start test epoch: 10)
+2025-08-23 20:09:55,480 - INFO - Epoch: 8 [0/60000 (0%)]	Loss: 0.050263
+2025-08-23 20:10:00,272 - INFO - Epoch: 8 [51200/60000 (85%)]	Loss: 0.025570
+2025-08-23 20:10:01,047 - INFO - Epoch: 8 Training - Average loss: 0.0396, Accuracy: 98.80%
+2025-08-23 20:10:01,047 - INFO - Epoch 8: Skipping test (start test epoch: 10)
+2025-08-23 20:10:01,096 - INFO - Epoch: 9 [0/60000 (0%)]	Loss: 0.036323
+2025-08-23 20:10:05,657 - INFO - Epoch: 9 [51200/60000 (85%)]	Loss: 0.060760
+2025-08-23 20:10:06,393 - INFO - Epoch: 9 Training - Average loss: 0.0359, Accuracy: 98.94%
+2025-08-23 20:10:06,393 - INFO - Epoch 9: Skipping test (start test epoch: 10)
+2025-08-23 20:10:06,442 - INFO - Epoch: 10 [0/60000 (0%)]	Loss: 0.042411
+2025-08-23 20:10:10,921 - INFO - Epoch: 10 [51200/60000 (85%)]	Loss: 0.017594
+2025-08-23 20:10:11,636 - INFO - Epoch: 10 Training - Average loss: 0.0323, Accuracy: 99.02%
+2025-08-23 20:10:12,432 - INFO - Test - Average loss: 0.0326, Accuracy: 98.84%
+2025-08-23 20:10:12,435 - INFO - Epoch 10: New best model saved with test accuracy: 98.84%
+2025-08-23 20:10:12,483 - INFO - Epoch: 11 [0/60000 (0%)]	Loss: 0.032154
+2025-08-23 20:10:16,788 - INFO - Epoch: 11 [51200/60000 (85%)]	Loss: 0.044692
+2025-08-23 20:10:17,487 - INFO - Epoch: 11 Training - Average loss: 0.0296, Accuracy: 99.09%
+2025-08-23 20:10:18,290 - INFO - Test - Average loss: 0.0348, Accuracy: 98.87%
+2025-08-23 20:10:18,292 - INFO - Epoch 11: New best model saved with test accuracy: 98.87%
+2025-08-23 20:10:18,344 - INFO - Epoch: 12 [0/60000 (0%)]	Loss: 0.027015
+2025-08-23 20:10:23,236 - INFO - Epoch: 12 [51200/60000 (85%)]	Loss: 0.041546
+2025-08-23 20:10:23,931 - INFO - Epoch: 12 Training - Average loss: 0.0284, Accuracy: 99.12%
+2025-08-23 20:10:24,779 - INFO - Test - Average loss: 0.0363, Accuracy: 98.73%
+2025-08-23 20:10:24,829 - INFO - Epoch: 13 [0/60000 (0%)]	Loss: 0.024294
+2025-08-23 20:10:29,441 - INFO - Epoch: 13 [51200/60000 (85%)]	Loss: 0.042894
+2025-08-23 20:10:30,142 - INFO - Epoch: 13 Training - Average loss: 0.0256, Accuracy: 99.23%
+2025-08-23 20:10:30,985 - INFO - Test - Average loss: 0.0337, Accuracy: 98.77%
+2025-08-23 20:10:31,031 - INFO - Epoch: 14 [0/60000 (0%)]	Loss: 0.033201
+2025-08-23 20:10:35,543 - INFO - Epoch: 14 [51200/60000 (85%)]	Loss: 0.022409
+2025-08-23 20:10:36,401 - INFO - Epoch: 14 Training - Average loss: 0.0246, Accuracy: 99.23%
+2025-08-23 20:10:37,253 - INFO - Test - Average loss: 0.0314, Accuracy: 98.90%
+2025-08-23 20:10:37,255 - INFO - Epoch 14: New best model saved with test accuracy: 98.90%
+2025-08-23 20:10:37,307 - INFO - Epoch: 15 [0/60000 (0%)]	Loss: 0.021466
+2025-08-23 20:10:41,773 - INFO - Epoch: 15 [51200/60000 (85%)]	Loss: 0.017763
+2025-08-23 20:10:42,542 - INFO - Epoch: 15 Training - Average loss: 0.0232, Accuracy: 99.29%
+2025-08-23 20:10:43,461 - INFO - Test - Average loss: 0.0299, Accuracy: 98.99%
+2025-08-23 20:10:43,462 - INFO - Epoch 15: New best model saved with test accuracy: 98.99%
+2025-08-23 20:10:43,511 - INFO - Epoch: 16 [0/60000 (0%)]	Loss: 0.019761
+2025-08-23 20:10:48,711 - INFO - Epoch: 16 [51200/60000 (85%)]	Loss: 0.042560
+2025-08-23 20:10:49,447 - INFO - Epoch: 16 Training - Average loss: 0.0202, Accuracy: 99.40%
+2025-08-23 20:10:50,330 - INFO - Test - Average loss: 0.0295, Accuracy: 99.08%
+2025-08-23 20:10:50,331 - INFO - Epoch 16: New best model saved with test accuracy: 99.08%
+2025-08-23 20:10:50,377 - INFO - Epoch: 17 [0/60000 (0%)]	Loss: 0.014458
+2025-08-23 20:10:55,072 - INFO - Epoch: 17 [51200/60000 (85%)]	Loss: 0.015318
+2025-08-23 20:10:55,858 - INFO - Epoch: 17 Training - Average loss: 0.0187, Accuracy: 99.42%
+2025-08-23 20:10:56,799 - INFO - Test - Average loss: 0.0279, Accuracy: 98.98%
+2025-08-23 20:10:56,862 - INFO - Epoch: 18 [0/60000 (0%)]	Loss: 0.009298
+2025-08-23 20:11:01,577 - INFO - Epoch: 18 [51200/60000 (85%)]	Loss: 0.023891
+2025-08-23 20:11:02,282 - INFO - Epoch: 18 Training - Average loss: 0.0176, Accuracy: 99.42%
+2025-08-23 20:11:03,134 - INFO - Test - Average loss: 0.0326, Accuracy: 98.98%
+2025-08-23 20:11:03,185 - INFO - Epoch: 19 [0/60000 (0%)]	Loss: 0.022600
+2025-08-23 20:11:08,056 - INFO - Epoch: 19 [51200/60000 (85%)]	Loss: 0.008447
+2025-08-23 20:11:08,749 - INFO - Epoch: 19 Training - Average loss: 0.0153, Accuracy: 99.50%
+2025-08-23 20:11:09,516 - INFO - Test - Average loss: 0.0284, Accuracy: 99.04%
+2025-08-23 20:11:09,559 - INFO - Epoch: 20 [0/60000 (0%)]	Loss: 0.008308
+2025-08-23 20:11:15,227 - INFO - Epoch: 20 [51200/60000 (85%)]	Loss: 0.026793
+2025-08-23 20:11:16,127 - INFO - Epoch: 20 Training - Average loss: 0.0150, Accuracy: 99.50%
+2025-08-23 20:11:17,138 - INFO - Test - Average loss: 0.0306, Accuracy: 99.06%
+2025-08-23 20:11:17,138 - INFO - Loading best model for final evaluation...
+2025-08-23 20:11:18,403 - INFO - Test - Average loss: 0.0295, Accuracy: 99.08%
+2025-08-23 20:11:18,403 - INFO - Best model from epoch 16 - Test accuracy: 99.08%
+2025-08-23 20:11:18,406 - INFO - Final model saved to C:\Users\24174\Desktop\GAN\LeNet_5\checkpoints\lenet5_final.pth
+2025-08-23 20:11:18,410 - INFO - Training completed in 121.20 seconds
+2025-08-23 20:11:18,410 - INFO - Final test accuracy: 99.08%
